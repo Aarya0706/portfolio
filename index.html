@@ -6,7 +6,7 @@
 <title>Aarya Shirsath — Software Engineer, Backend &amp; AI Systems</title>
 <meta name="description" content="Aarya Shirsath — Backend and AI systems engineer building deployed products end to end, from a Next.js/Groq-powered pilgrimage platform to a 6.36M-row fraud model. B.Tech CSE, VIT Bhopal. Python, FastAPI, AWS.">
 <meta property="og:title" content="Aarya Shirsath — Software Engineer, Backend &amp; AI Systems">
-<meta property="og:description" content="Backend and AI systems engineer shipping deployed products end to end. Nine live products, top 10% TCS CodeVita.">
+<meta property="og:description" content="Backend and AI systems engineer shipping deployed products end to end. Eight live products, top 10% TCS CodeVita.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -660,7 +660,7 @@
       <div class="metrics-row">
         <a class="metric-chip" href="https://templeheritage.me/" target="_blank" rel="noopener noreferrer"><b>Groq API</b>Temple Heritage</a>
         <a class="metric-chip" href="https://fraud-detection-api-eta.vercel.app/" target="_blank" rel="noopener noreferrer"><b>0.9998</b>AUC · FraudShield AI</a>
-        <a class="metric-chip" href="#projects"><b>9</b>Deployed products</a>
+        <a class="metric-chip" href="#projects"><b>8</b>Deployed products</a>
         <a class="metric-chip" href="https://drive.google.com/file/d/1NnsJs3G7Jfk15UCRLbvGYPyOhxbh2yOk/view?usp=sharing" target="_blank"><b>Top 10%</b>TCS CodeVita S13</a>
       </div>
       <div class="hero-cta-row" style="animation-delay:.7s">
@@ -697,7 +697,7 @@
   <h2 class="sec-title reveal">I design, build, and ship production software — not just notebooks.</h2>
   <div class="about-layout">
     <div class="about-copy reveal">
-      <p class="about-short">I build practical software at the intersection of <strong>AI/ML, backend engineering and full-stack development</strong>, with nine projects, eight of them live and all with public code, not just local demos.</p>
+      <p class="about-short">I build practical software at the intersection of <strong>AI/ML, backend engineering and full-stack development</strong>, with eleven projects, eight of them live and all with public code, not just local demos.</p>
       <p class="about-long">My work spans the full lifecycle: data modeling, API design, authentication, ML pipelines and deployment.</p>
       <div class="about-block">
         <span class="about-label">Recent builds</span>
@@ -729,7 +729,7 @@
         <a href="mailto:arshir07@gmail.com"><span>Email</span><span>↗</span></a>
       </div>
       <div class="stat-strip reveal">
-        <div class="stat"><b data-count="10">0</b><span>Projects built</span></div>
+        <div class="stat"><b data-count="11">0</b><span>Projects built</span></div>
         <div class="stat"><b data-count="482">0</b><span>Contributions this year</span></div>
         <div class="stat"><b data-count="6.3" data-decimal="1" data-suffix="M">0</b><span>Transactions modeled</span></div>
         <div class="stat"><b data-count="10" data-prefix="Top " data-suffix="%">0</b><span>CodeVita global rank</span></div>
@@ -752,7 +752,7 @@
       <div class="row"><span>Degree</span><b>B.Tech, CSE '27</b></div>
       <div class="row"><span>University</span><b>VIT Bhopal</b></div>
       <div class="row"><span>Focus</span><b>AI / ML · Full-Stack</b></div>
-      <div class="row"><span>Live products</span><b>9 deployed, public URLs</b></div>
+      <div class="row"><span>Live products</span><b>8 deployed, public URLs</b></div>
       <div class="row"><span>Status</span><b>Open to SDE / Backend &amp; AI/ML Opportunities</b></div>
     </div>
   </div>
@@ -867,7 +867,6 @@
     <div class="lang-card-label">Applied in</div>
     <div class="applied-list">
       <div class="applied-row"><span class="applied-skill">LLM Applications</span><span class="applied-arrow">→</span><span class="applied-proj">Temple Heritage · MediAgent</span></div>
-      <div class="applied-row"><span class="applied-skill">RAG Systems</span><span class="applied-arrow">→</span><span class="applied-proj">RAG Chatbot</span></div>
       <div class="applied-row"><span class="applied-skill">Multi-Agent Systems</span><span class="applied-arrow">→</span><span class="applied-proj">MediAgent</span></div>
       <div class="applied-row"><span class="applied-skill">AI Workflow Design</span><span class="applied-arrow">→</span><span class="applied-proj">MediAgent · EduGrade</span></div>
       <div class="applied-row"><span class="applied-skill">Explainable ML</span><span class="applied-arrow">→</span><span class="applied-proj">FraudShield</span></div>
@@ -1147,6 +1146,32 @@
     <div class="proj">
       <div class="proj-num">04</div>
       <div>
+        <div class="proj-title">Claims Agent — Claim Extraction &amp; Classification</div>
+        <div class="proj-tagline">Extracts every factual claim from a long answer and checks each one against a fact table with live tool calls.</div>
+        <div class="proj-desc">Python agent that reads long answers about speaker products, pulls out each factual
+          claim sentence, and labels it supported, contradicted or unknown by calling a brand-facts lookup tool.
+          Claim locations are computed in Python rather than trusted from the model, and every output is strictly
+          validated. A deterministic exact-span scorer compares a v1 baseline prompt against a v2 sentence-index prompt.</div>
+        <div class="proj-group">
+          <div class="proj-group-label">Stack</div>
+          <div class="proj-meta"><span>Python</span><span>Gemini API</span><span>FastAPI</span><span>PostgreSQL</span><span>Pytest</span></div>
+        </div>
+        <div class="proj-group">
+          <div class="proj-group-label">Engineering</div>
+          <div class="proj-eng"><span>Tool-Calling Loop</span><span>Strict Output Validation</span><span>Provider Abstraction</span><span>Resumable Eval Runs</span></div>
+        </div>
+        <div class="proj-group">
+          <div class="proj-group-label">Metrics</div>
+          <div class="proj-metrics"><span>≤3-turn tool loop per answer</span><span>v1 vs v2 prompt comparison</span><span>Deterministic exact-span scorer</span></div>
+        </div>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/Aarya0706/claims-agent" target="_blank">GitHub →</a>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="proj-num">05</div>
+      <div>
         <div class="proj-title">Ledger — Nifty Research Assistant</div>
         <div class="proj-tagline">Turns a plain-English trading question into a structured, backtested experiment.</div>
         <div class="proj-desc">Research prototype that extracts a testable trading experiment from natural
@@ -1171,7 +1196,34 @@
       </div>
     </div>
     <div class="proj">
-      <div class="proj-num">05</div>
+      <div class="proj-num">06</div>
+      <div>
+        <div class="proj-title">Sloth Standup — Local Git Standup Bot</div>
+        <div class="proj-tagline">Writes your daily standup from your git commits, entirely on your own machine.</div>
+        <div class="proj-desc">Command-line tool that reads recent commits, uncommitted work and open pull requests,
+          then has an open-weight Qwen2.5 model running inside Python write a two-line standup. No Ollama, no server,
+          no API key, and no code leaves the laptop. Works offline after a one-time model download and can run daily
+          through a scheduled task.</div>
+        <div class="proj-group">
+          <div class="proj-group-label">Stack</div>
+          <div class="proj-meta"><span>Python</span><span>Qwen2.5</span><span>llama-cpp-python</span><span>Git</span><span>GitHub CLI</span></div>
+        </div>
+        <div class="proj-group">
+          <div class="proj-group-label">Engineering</div>
+          <div class="proj-eng"><span>Local Inference</span><span>Git Log Parsing</span><span>Config-Swappable Model</span><span>Scheduled Runs</span></div>
+        </div>
+        <div class="proj-group">
+          <div class="proj-group-label">Metrics</div>
+          <div class="proj-metrics"><span>No API key, zero per-run cost</span><span>Fully offline after one-time ~1 GB download</span><span>Monday lookback to Friday</span></div>
+        </div>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/Aarya0706/sloth-standup" target="_blank">GitHub →</a>
+        <a class="proj-link" href="https://dev.to/aarya0706/sloth-standup-a-standup-writer-that-reads-my-git-log-so-i-dont-have-to-11oe" target="_blank" rel="noopener">DEV Post →</a>
+      </div>
+    </div>
+    <div class="proj">
+      <div class="proj-num">07</div>
       <div>
         <div class="proj-title">EduGrade-AI</div>
         <div class="proj-tagline">Automates assignment grading with a two-layer plagiarism check built in.</div>
@@ -1197,7 +1249,7 @@
       </div>
     </div>
     <div class="proj">
-      <div class="proj-num">06</div>
+      <div class="proj-num">08</div>
       <div>
         <div class="proj-title">Feedants — Competition Details Screen</div>
         <div class="proj-tagline">A full-stack assignment where nothing is hardcoded — every state is computed live from the database.</div>
@@ -1224,7 +1276,7 @@
       </div>
     </div>
     <div class="proj">
-      <div class="proj-num">07</div>
+      <div class="proj-num">09</div>
       <div>
         <div class="proj-title">BillGuard AI — Invoice Auditor</div>
         <div class="proj-tagline">A vision model reads the invoice; deterministic Python rules decide what gets flagged.</div>
@@ -1252,33 +1304,7 @@
       </div>
     </div>
     <div class="proj">
-      <div class="proj-num">08</div>
-      <div>
-        <div class="proj-title">Document Q&A — RAG Chatbot</div>
-        <div class="proj-tagline">Answers only from your own PDFs — and says so when it can't.</div>
-        <div class="proj-desc">Retrieval-augmented chatbot built with LangChain, Gemini embeddings, and
-          ChromaDB. Every answer cites its source document, page, and similarity score, and the system
-          explicitly declines to answer when the retrieved context doesn't support one.</div>
-        <div class="proj-group">
-          <div class="proj-group-label">Stack</div>
-          <div class="proj-meta"><span>LangChain</span><span>Gemini</span><span>ChromaDB</span><span>Render</span></div>
-        </div>
-        <div class="proj-group">
-          <div class="proj-group-label">Engineering</div>
-          <div class="proj-eng"><span>RAG Pipeline</span><span>Source Grounding</span><span>Rate-Limit-Aware Ingestion</span></div>
-        </div>
-        <div class="proj-group">
-          <div class="proj-group-label">Metrics</div>
-          <div class="proj-metrics"><span>Every answer cited: doc + page + score</span><span>Stays inside free-tier quotas</span></div>
-        </div>
-      </div>
-      <div class="proj-links">
-        <a class="proj-link" href="https://github.com/Aarya0706/rag-chatbot" target="_blank">GitHub →</a>
-        <a class="proj-link" href="https://rag-chatbot-icae.onrender.com/" target="_blank">Live Demo →</a>
-      </div>
-    </div>
-    <div class="proj">
-      <div class="proj-num">09</div>
+      <div class="proj-num">10</div>
       <div>
         <div class="proj-title">Autonomous Lunar Landing — PPO</div>
         <div class="proj-tagline">A reinforcement-learning agent judged on landings, not just reward.</div>
@@ -1303,7 +1329,7 @@
       </div>
     </div>
     <div class="proj">
-      <div class="proj-num">10</div>
+      <div class="proj-num">11</div>
       <div>
         <div class="proj-title">Healthcare Appointment &amp; Follow-up Manager</div>
         <div class="proj-tagline">One platform, three portals — patient, doctor, and admin, kept in sync by an LLM.</div>
@@ -1474,6 +1500,13 @@
       <div class="cp-label">Submitted BillGuard AI, an open-model invoice auditor for freelancers (DEV challenge)</div>
       <a class="cert-link" href="https://dev.to/aarya0706/billguard-ai-an-open-model-invoice-auditor-for-freelancers-4ii7" target="_blank" rel="noopener">DEV Post →</a>
       <a class="cert-link" style="margin-left:18px;" href="https://github.com/Aarya0706/billguard-ai" target="_blank" rel="noopener">GitHub →</a>
+    </div>
+    <div>
+      <div class="big">Week 3</div>
+      <div class="cp-title">Hacktoberfest Open-Source AI Challenge</div>
+      <div class="cp-label">Submitted Sloth Standup, a local open-model standup writer that reads your git log (DEV challenge)</div>
+      <a class="cert-link" href="https://dev.to/aarya0706/sloth-standup-a-standup-writer-that-reads-my-git-log-so-i-dont-have-to-11oe" target="_blank" rel="noopener">DEV Post →</a>
+      <a class="cert-link" style="margin-left:18px;" href="https://github.com/Aarya0706/sloth-standup" target="_blank" rel="noopener">GitHub →</a>
     </div>
   </div>
 </section>
