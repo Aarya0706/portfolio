@@ -198,7 +198,7 @@ A PPO agent built with Stable-Baselines3 that learns to land a spacecraft, with 
 
 ### Backend & APIs
 
-`FastAPI` `Node.js` `Express` `Flask` `REST APIs` `Pydantic` `Uvicorn` `SQLAlchemy` `Prisma`
+`Spring Boot` `FastAPI` `Node.js` `Express` `Flask` `REST APIs` `Microservice Patterns` `Pydantic` `Uvicorn` `SQLAlchemy` `Prisma`
 
 ### AI / ML
 
@@ -210,15 +210,30 @@ A PPO agent built with Stable-Baselines3 that learns to land a spacecraft, with 
 
 ### Infrastructure & DevOps
 
-`AWS EC2` `S3` `IAM` `VPC` `Docker` `Vercel` `Render` `Git` `GitHub`
+`AWS EC2` `S3` `IAM` `VPC` `Docker` `Vercel` `Render` `Linux` `Postman` `Git` `GitHub`
 
 ### Databases
 
-`PostgreSQL` `Supabase` `MySQL` `SQLite` `ChromaDB`
+`PostgreSQL` `MongoDB` `Supabase` `MySQL` `SQLite` `ChromaDB`
+
+### Testing
+
+`Playwright` `End-to-End Testing` `Manual Testing` `Salesforce`
 
 ---
 
 # 💼 Experience
+
+### Full Stack Engineering Intern — Pravar AI (Quality Engineering & Test Automation)
+
+**Nov 2026 – Present · Bengaluru**
+
+* 🧪 Wrote **100+ test cases** for self-serve onboarding, CRM integration and AI agent workflows, including access control
+* 🐞 Found and reported **15+ bugs and UX issues** across AI agent workflows
+* 🔗 Validated a **Salesforce integration** end to end: connection, data sync, field mapping, deduplication
+* 📘 Documented the **Playwright** end-to-end automation framework (TypeScript)
+
+---
 
 ### AI/ML Intern — MPOnline
 
@@ -248,6 +263,8 @@ Built **TaskBoard**, a full-stack task management system using Flask and MySQL.
 
 * 🥇 **TCS CodeVita Season 13** — Top 10% globally · 90th percentile · Global Rank **15,033**
 * 💻 **HackerRank Certified Software Engineer**
+* 🤖 **HackerRank Orchestrate (Oct 2026)** — AI deletion-audit agent · 68th percentile of 4,000+ entrants
+* 🌱 **OSCI 2026 Contributor** — 4 merged PRs across 3 repositories · SWOC S7 Contributor · Hacktoberfest 2026
 * ☁️ **AWS Cloud Training** — EC2, S3, IAM & VPC
 * 🤖 **ServiceNow Virtual Internship** — Agentic AI & workflow automation
 * 🌐 **Computer Networking** — Coursera · TCP/IP, DNS, HTTP
